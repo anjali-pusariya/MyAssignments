@@ -1,0 +1,5 @@
+INFO: System started
+WARNING: Low disk space
+ERROR: File not found ERROR
+INFO: Operation successful
+ERROR: Could not connect to database
